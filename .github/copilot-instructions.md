@@ -61,7 +61,7 @@ docker build \
 ### BoxLang Installation
 - [build/util/install-bx.sh](build/util/install-bx.sh) uses the official installer:
   ```bash
-  curl -fsSL https://install.boxlang.io | /bin/bash -s -- --without-commandbox
+  curl -fsSL https://install.boxlang.io | /bin/bash -s -- --without-commandbox --non-interactive
   ```
 - Requires `BOXLANG_VERSION` env var - fails fast if missing
 - Installs to `/usr/local/bin/boxlang` and creates `~/.boxlang/` home
