@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Adding non-interactive mode for the BoxLang installer
+
 ## [1.26.0] - 2026-11-03
 
 ## [1.25.0] - 2026-10-02

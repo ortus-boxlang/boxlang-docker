@@ -61,7 +61,7 @@ docker build \
 ### BoxLang Installation
 - [build/util/install-bx.sh](build/util/install-bx.sh) uses the official installer:
   ```bash
-  curl -fsSL https://install.boxlang.io | /bin/bash -s -- --without-commandbox
+  curl -fsSL https://install.boxlang.io | /bin/bash -s -- --without-commandbox --non-interactive
   ```
 - Requires `BOXLANG_VERSION` env var - fails fast if missing
 - Installs to `/usr/local/bin/boxlang` and creates `~/.boxlang/` home
@@ -212,7 +212,7 @@ Published tags follow pattern:
 
 ## External Dependencies
 
-- **Base Images**: `eclipse-temurin:21-jre-noble` (Debian), `eclipse-temurin:21-jre-alpine` (Alpine)
+- **Base Images**: `eclipse-temurin:21-jre-resolute` (Debian), `eclipse-temurin:21-jre-alpine` (Alpine)
 - **BoxLang Installer**: https://install.boxlang.io (curl-based install script)
 - **Nginx**: Only in `-nginx` variants, configured as reverse proxy to MiniServer
 - **Documentation**: https://boxlang.ortusbooks.com/getting-started/running-boxlang/docker
